@@ -25,7 +25,11 @@ done:
 * Host (inferior) - es la maquina puente para entrar a la maquina para trabajar, esta es siempre la misma.
 
 NOTA: mete todas las opciones correctamente, saludos y suerte.
- 
+
+* Ahora seleccione la sesión que definio y meta su password como se muestra en la imagen.
+
+.. image:: x9.png 
+
 * La siguiente imagen muestra el estado inicial del escritorio remoto.
 
 .. image:: x4.png
@@ -40,6 +44,8 @@ NOTA: mete todas las opciones correctamente, saludos y suerte.
 
 .. image:: x7.png
 
+* Para salir de **x2Go** presiona el botón rojo en la esquina inferior derecha que se muestra en la imagen de arriba. Luego preione el botón 
+**Logout**, es todo.
 
 .. image:: x8.png
 
