@@ -26,7 +26,7 @@ done:
 
 NOTA: mete todas las opciones correctamente, saludos y suerte.
 
-* Ahora seleccione la sesión que definio y meta su password como se muestra en la imagen.
+* Ahora seleccione la sesión que definio y mete tu password como se muestra en la imagen.
 
 .. image:: x9.png 
 
@@ -44,12 +44,10 @@ NOTA: mete todas las opciones correctamente, saludos y suerte.
 
 .. image:: x7.png
 
-* Para salir de **x2Go** presiona el botón rojo en la esquina inferior derecha que se muestra en la imagen de arriba. Luego preione el botón 
-**Logout**, es todo.
+* Para salir de **x2Go** presiona el botón rojo de la esquina inferior derecha que se muestra en la imagen de arriba. 
+
+* Ahora presione el botón **Logout**, como se muesdtra en la siguiente imagen.
 
 .. image:: x8.png
 
-.. image:: x9.png
-
-.. image:: x10.png
 
