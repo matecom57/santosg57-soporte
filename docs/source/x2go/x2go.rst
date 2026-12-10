@@ -1,10 +1,11 @@
 X2Go
 ====
 
-X2Go es un software de código abierto de **escritorio remoto** para Linux que usa el protocolo NX (y se encapsula por SSH) para dar acceso 
+X2Go es un software de código abierto para tener un  **escritorio remoto** para Linux que usa el protocolo NX (y se encapsula por SSH) para 
+dar acceso 
 gráfico a distancia de forma fluida y cifrada.
 
-Este software te permitira tener un escritorio de ubuntu en tu magina local.
+Este software te permitira tener un escritorio de ubuntu en tu maquina local.
 
 **PASO 1:** Baja el software que corresponde a tu sistema operativo de la liga:
 
