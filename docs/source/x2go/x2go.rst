@@ -13,11 +13,20 @@ https://wiki.x2go.org/doku.php
 
 **PASO 2:** Instala la aplicación a partir del software instalado.
 
-**PASO 3:** Con el boton en la barra de herrammientas de x2go, crea una sesión como se muestra en la siguiente figura:
+**PASO 3:** Levanta la aplicación, con el boton de la barra de herrammientas de x2go, crea una sesión como se muestra en la siguiente 
+figura:
 
 .. image:: x12.png
 
-.. image:: x2.png
+done:
+
+* Host (superior) - es la dirección IP de alguna maquina que conforma el Cluster de computadoras. Esta maquina es donde entraras para 
+trabajar.
+* Usuario - es tu usuario del Cluster
+* Host (inferior) - es la maquina puente para entrar a la maquina para trabajar, esta es siempre la misma.
+
+NOTA: meta todas las opciones correctamente, saludos y suerte.
+ 
 
 .. image:: x3.png
 
