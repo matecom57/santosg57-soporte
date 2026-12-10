@@ -1,7 +1,7 @@
 Soporte Técnico
 ===================================
 
-Vienvenido al proyecto de dar soporte técnico 
+Bienvenido al proyecto de dar soporte técnico 
 
 .. note::
 
