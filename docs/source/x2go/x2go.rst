@@ -17,8 +17,6 @@ https://wiki.x2go.org/doku.php
 
 .. image:: x12.png
 
-.. image:: x1.png
-
 .. image:: x2.png
 
 .. image:: x3.png
