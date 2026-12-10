@@ -25,12 +25,13 @@ trabajar.
 * Usuario - es tu usuario del Cluster
 * Host (inferior) - es la maquina puente para entrar a la maquina para trabajar, esta es siempre la misma.
 
-NOTA: meta todas las opciones correctamente, saludos y suerte.
+NOTA: mete todas las opciones correctamente, saludos y suerte.
  
-
-.. image:: x3.png
+* La siguiente imagen muestra el estado inicial del escritorio remoto.
 
 .. image:: x4.png
+
+.. image:: x3.png
 
 .. image:: x5.png
 
