@@ -30,11 +30,9 @@ NOTA: mete todas las opciones correctamente, saludos y suerte.
 
 .. image:: x4.png
 
-* En las siguientes dos imágenes se activa una terminal en ubuntu.
+* Las siguientes dos imágenes se activa una terminal en ubuntu. Presione el botón inferior izquierdo para hacer esto.
 
 .. image:: x3.png
-
-.. image:: x5.png
 
 .. image:: x6.png
 
