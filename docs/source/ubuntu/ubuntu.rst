@@ -41,10 +41,13 @@ Arrancar desde la USB
 
 1. Inserta la memoria USB en la computadora donde quieres probar o instalar Ubuntu y reiníciala.
 
-2. Entra al menú de arranque (Boot Menu) pulsando repetidamente la tecla correspondiente según el fabricante (por ejemplo, ``F12``, F2, F10 o 
-Esc al encender).
+2. Entra al menú de arranque (Boot Menu) pulsando repetidamente la tecla correspondiente según el fabricante (por ejemplo, ``F12``, ``F2``, ``F10`` o ``Esc`` al 
+encender).
 
 3. Elige tu memoria USB y presiona Enter.
+
+4. Sigue lo que se te indica.
+
 
 
 
