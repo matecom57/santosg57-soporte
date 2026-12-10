@@ -30,6 +30,8 @@ NOTA: mete todas las opciones correctamente, saludos y suerte.
 
 .. image:: x4.png
 
+* En las siguientes dos imágenes se activa una terminal en ubuntu.
+
 .. image:: x3.png
 
 .. image:: x5.png
