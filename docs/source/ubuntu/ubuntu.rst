@@ -1,7 +1,7 @@
 ubuntu
 ======
 
-**Instalacíon de Ubuntu 26.04.1 (Resolute Raccoon) en una PC de escritorio.
+**Instalacíon de Ubuntu 26.04.1 (Resolute Raccoon) en una PC de escritorio**.
 
 **PASO 1:** Bajar la imagen del sistema operativo de la dirrección:
 
