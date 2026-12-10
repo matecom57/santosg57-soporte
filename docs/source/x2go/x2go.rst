@@ -13,7 +13,7 @@ https://wiki.x2go.org/doku.php
 
 **PASO 2:** Instala la aplicación a partir del software instalado.
 
-**PASO 3:** Levanta la aplicación, con el boton de la barra de herrammientas de x2go, crea una sesión como se muestra en la siguiente 
+**PASO 3:** Levanta la aplicación, con el botón de la barra de herrammientas de x2go, crea una sesión como se muestra en la siguiente 
 figura:
 
 .. image:: x12.png
