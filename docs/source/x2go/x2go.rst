@@ -36,7 +36,10 @@ NOTA: mete todas las opciones correctamente, saludos y suerte.
 
 .. image:: x6.png
 
+* Ya estas en una terminal, puedes trabajar, listo.
+
 .. image:: x7.png
+
 
 .. image:: x8.png
 
