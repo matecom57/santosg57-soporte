@@ -13,6 +13,7 @@ Contenido
 .. toctree::
 
    x2go/x2go.rst
+   ubuntu/ubuntu.rst
 
 
 Si tienes problemas o dudas escribeme a: santosg572@gmail.com
