@@ -20,8 +20,7 @@ figura:
 
 done:
 
-* Host (superior) - es la dirección IP de alguna maquina que conforma el Cluster de computadoras. Esta maquina es donde entraras para 
-trabajar.
+* Host (superior) - es la dirección IP de alguna maquina que conforma el Cluster de computadoras. Esta maquina es donde entraras para trabajar.
 * Usuario - es tu usuario del Cluster
 * Host (inferior) - es la maquina puente para entrar a la maquina para trabajar, esta es siempre la misma.
 
