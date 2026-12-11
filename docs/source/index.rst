@@ -14,6 +14,7 @@ Contenido
 
    x2go/x2go.rst
    ubuntu/ubuntu.rst
+   vista_complet.rst
 
 
 Si tienes problemas o dudas escribeme a: santosg572@gmail.com
